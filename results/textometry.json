@@ -1,0 +1,65 @@
+{
+  "corpus": "train",
+  "comments": 43410,
+  "tokens": 571623,
+  "forms": 26250,
+  "hapax": 12819,
+  "mean_tokens_per_comment": 13.17,
+  "tokens_by_class": {
+    "positive": 204304,
+    "negative": 117004,
+    "ambiguous": 59545,
+    "neutral": 163202
+  },
+  "comments_by_class": {
+    "positive": 15926,
+    "negative": 8689,
+    "ambiguous": 4190,
+    "neutral": 12823
+  },
+  "kwic_counts": {
+    "love": {
+      "total": 1915,
+      "positive": 1632,
+      "neutral": 101,
+      "mixed": 91,
+      "negative": 58,
+      "ambiguous": 33
+    },
+    "hate": {
+      "total": 409,
+      "negative": 240,
+      "positive": 66,
+      "mixed": 42,
+      "neutral": 36,
+      "ambiguous": 25
+    },
+    "sorry": {
+      "total": 759,
+      "negative": 508,
+      "positive": 86,
+      "ambiguous": 20,
+      "neutral": 29,
+      "mixed": 116
+    },
+    "wow": {
+      "total": 485,
+      "positive": 194,
+      "ambiguous": 157,
+      "mixed": 83,
+      "negative": 35,
+      "neutral": 16
+    }
+  },
+  "cooccurrence": {
+    "vocab": 1281,
+    "pairs_kept": 1403,
+    "min_word_comments": 30,
+    "min_pair_comments": 10
+  },
+  "specificity": {
+    "min_count": 10,
+    "forms": 3740,
+    "tokens": 544055
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "model": "Linear SVM",
+  "test_size": 5228,
+  "classes": [
+    "positive",
+    "negative",
+    "ambiguous",
+    "neutral"
+  ],
+  "macro_f1": 0.6433,
+  "accuracy": 0.666,
+  "per_class": {
+    "positive": {
+      "precision": 0.8091,
+      "recall": 0.7544,
+      "f1-score": 0.7808,
+      "support": 1950.0
+    },
+    "negative": {
+      "precision": 0.6349,
+      "recall": 0.5878,
+      "f1-score": 0.6104,
+      "support": 1133.0
+    },
+    "ambiguous": {
+      "precision": 0.5217,
+      "recall": 0.6475,
+      "f1-score": 0.5778,
+      "support": 539.0
+    },
+    "neutral": {
+      "precision": 0.5887,
+      "recall": 0.6202,
+      "f1-score": 0.604,
+      "support": 1606.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      1471,
+      108,
+      62,
+      309
+    ],
+    [
+      106,
+      666,
+      79,
+      282
+    ],
+    [
+      38,
+      47,
+      349,
+      105
+    ],
+    [
+      203,
+      228,
+      179,
+      996
+    ]
+  ],
+  "macro_f1_ci95": [
+    0.6293,
+    0.6575
+  ],
+  "mixed": {
+    "size": 199,
+    "prediction_in_annotated_groups": 0.8241
+  }
+}

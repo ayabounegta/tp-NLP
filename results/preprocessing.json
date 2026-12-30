@@ -1,0 +1,47 @@
+{
+  "train": {
+    "rows": 43410,
+    "multi_label": 7102,
+    "multi_label_same_group": 3722,
+    "mixed_excluded": 1782,
+    "empty_after_cleaning": 1,
+    "train_text_seen_in_dev_or_test": 184,
+    "usable": 41444,
+    "classes": {
+      "positive": 15798,
+      "negative": 8673,
+      "ambiguous": 4179,
+      "neutral": 12794
+    }
+  },
+  "dev": {
+    "rows": 5426,
+    "multi_label": 878,
+    "multi_label_same_group": 458,
+    "mixed_excluded": 211,
+    "empty_after_cleaning": 0,
+    "train_text_seen_in_dev_or_test": 0,
+    "usable": 5215,
+    "classes": {
+      "positive": 2037,
+      "negative": 1082,
+      "ambiguous": 504,
+      "neutral": 1592
+    }
+  },
+  "test": {
+    "rows": 5427,
+    "multi_label": 837,
+    "multi_label_same_group": 437,
+    "mixed_excluded": 199,
+    "empty_after_cleaning": 0,
+    "train_text_seen_in_dev_or_test": 0,
+    "usable": 5228,
+    "classes": {
+      "positive": 1950,
+      "negative": 1133,
+      "ambiguous": 539,
+      "neutral": 1606
+    }
+  }
+}

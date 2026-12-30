@@ -1,0 +1,652 @@
+{
+  "classes": [
+    "positive",
+    "negative",
+    "ambiguous",
+    "neutral"
+  ],
+  "train_size": 41444,
+  "dev_size": 5215,
+  "majority_reference": {
+    "class": "positive",
+    "macro_f1": 0.1404,
+    "accuracy": 0.3906,
+    "per_class": {
+      "positive": {
+        "precision": 0.3906,
+        "recall": 1.0,
+        "f1-score": 0.5618,
+        "support": 2037.0
+      },
+      "negative": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1082.0
+      },
+      "ambiguous": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 504.0
+      },
+      "neutral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1592.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2037,
+        0,
+        0,
+        0
+      ],
+      [
+        1082,
+        0,
+        0,
+        0
+      ],
+      [
+        504,
+        0,
+        0,
+        0
+      ],
+      [
+        1592,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "best_per_family": {
+    "Rules": {
+      "model": "Rules",
+      "params": {},
+      "macro_f1": 0.549,
+      "accuracy": 0.5893,
+      "per_class": {
+        "positive": {
+          "precision": 0.7657,
+          "recall": 0.648,
+          "f1-score": 0.7019,
+          "support": 2037.0
+        },
+        "negative": {
+          "precision": 0.6469,
+          "recall": 0.3623,
+          "f1-score": 0.4645,
+          "support": 1082.0
+        },
+        "ambiguous": {
+          "precision": 0.4105,
+          "recall": 0.5139,
+          "f1-score": 0.4564,
+          "support": 504.0
+        },
+        "neutral": {
+          "precision": 0.4889,
+          "recall": 0.6922,
+          "f1-score": 0.5731,
+          "support": 1592.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1320,
+          67,
+          122,
+          528
+        ],
+        [
+          103,
+          392,
+          106,
+          481
+        ],
+        [
+          65,
+          37,
+          259,
+          143
+        ],
+        [
+          236,
+          110,
+          144,
+          1102
+        ]
+      ]
+    },
+    "Naive Bayes": {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "complement",
+        "alpha": 1.0,
+        "ngrams": 2
+      },
+      "seconds": 1.79,
+      "macro_f1": 0.571,
+      "accuracy": 0.6165,
+      "per_class": {
+        "positive": {
+          "precision": 0.7084,
+          "recall": 0.8076,
+          "f1-score": 0.7548,
+          "support": 2037.0
+        },
+        "negative": {
+          "precision": 0.5853,
+          "recall": 0.5139,
+          "f1-score": 0.5472,
+          "support": 1082.0
+        },
+        "ambiguous": {
+          "precision": 0.5154,
+          "recall": 0.4325,
+          "f1-score": 0.4703,
+          "support": 504.0
+        },
+        "neutral": {
+          "precision": 0.5237,
+          "recall": 0.5,
+          "f1-score": 0.5116,
+          "support": 1592.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1645,
+          79,
+          45,
+          268
+        ],
+        [
+          186,
+          556,
+          31,
+          309
+        ],
+        [
+          79,
+          60,
+          218,
+          147
+        ],
+        [
+          412,
+          255,
+          129,
+          796
+        ]
+      ]
+    },
+    "Linear SVM": {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.1,
+        "class_weight": "balanced",
+        "ngrams": 2
+      },
+      "seconds": 2.28,
+      "macro_f1": 0.628,
+      "accuracy": 0.6548,
+      "per_class": {
+        "positive": {
+          "precision": 0.8124,
+          "recall": 0.7378,
+          "f1-score": 0.7733,
+          "support": 2037.0
+        },
+        "negative": {
+          "precision": 0.5992,
+          "recall": 0.5749,
+          "f1-score": 0.5868,
+          "support": 1082.0
+        },
+        "ambiguous": {
+          "precision": 0.5056,
+          "recall": 0.629,
+          "f1-score": 0.5606,
+          "support": 504.0
+        },
+        "neutral": {
+          "precision": 0.5724,
+          "recall": 0.6112,
+          "f1-score": 0.5911,
+          "support": 1592.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1503,
+          125,
+          85,
+          324
+        ],
+        [
+          99,
+          622,
+          61,
+          300
+        ],
+        [
+          32,
+          52,
+          317,
+          103
+        ],
+        [
+          216,
+          239,
+          164,
+          973
+        ]
+      ]
+    }
+  },
+  "grid": [
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "multinomial",
+        "alpha": 0.1,
+        "ngrams": 1
+      },
+      "macro_f1": 0.4618,
+      "accuracy": 0.557,
+      "seconds": 2.0
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "multinomial",
+        "alpha": 0.1,
+        "ngrams": 2
+      },
+      "macro_f1": 0.5161,
+      "accuracy": 0.5822,
+      "seconds": 3.03
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "multinomial",
+        "alpha": 0.3,
+        "ngrams": 1
+      },
+      "macro_f1": 0.4484,
+      "accuracy": 0.564,
+      "seconds": 2.33
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "multinomial",
+        "alpha": 0.3,
+        "ngrams": 2
+      },
+      "macro_f1": 0.4873,
+      "accuracy": 0.5875,
+      "seconds": 2.42
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "multinomial",
+        "alpha": 1.0,
+        "ngrams": 1
+      },
+      "macro_f1": 0.406,
+      "accuracy": 0.5544,
+      "seconds": 1.96
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "multinomial",
+        "alpha": 1.0,
+        "ngrams": 2
+      },
+      "macro_f1": 0.4004,
+      "accuracy": 0.5547,
+      "seconds": 2.58
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "multinomial",
+        "alpha": 3.0,
+        "ngrams": 1
+      },
+      "macro_f1": 0.3238,
+      "accuracy": 0.5087,
+      "seconds": 2.17
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "multinomial",
+        "alpha": 3.0,
+        "ngrams": 2
+      },
+      "macro_f1": 0.2963,
+      "accuracy": 0.4899,
+      "seconds": 1.65
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "multinomial",
+        "alpha": 10.0,
+        "ngrams": 1
+      },
+      "macro_f1": 0.2154,
+      "accuracy": 0.4341,
+      "seconds": 1.64
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "multinomial",
+        "alpha": 10.0,
+        "ngrams": 2
+      },
+      "macro_f1": 0.1978,
+      "accuracy": 0.423,
+      "seconds": 1.83
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "complement",
+        "alpha": 0.1,
+        "ngrams": 1
+      },
+      "macro_f1": 0.5399,
+      "accuracy": 0.5835,
+      "seconds": 1.98
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "complement",
+        "alpha": 0.1,
+        "ngrams": 2
+      },
+      "macro_f1": 0.5428,
+      "accuracy": 0.5845,
+      "seconds": 1.8
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "complement",
+        "alpha": 0.3,
+        "ngrams": 1
+      },
+      "macro_f1": 0.5407,
+      "accuracy": 0.5864,
+      "seconds": 1.73
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "complement",
+        "alpha": 0.3,
+        "ngrams": 2
+      },
+      "macro_f1": 0.5583,
+      "accuracy": 0.599,
+      "seconds": 2.05
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "complement",
+        "alpha": 1.0,
+        "ngrams": 1
+      },
+      "macro_f1": 0.5501,
+      "accuracy": 0.6006,
+      "seconds": 1.61
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "complement",
+        "alpha": 1.0,
+        "ngrams": 2
+      },
+      "macro_f1": 0.571,
+      "accuracy": 0.6165,
+      "seconds": 1.79
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "complement",
+        "alpha": 3.0,
+        "ngrams": 1
+      },
+      "macro_f1": 0.5562,
+      "accuracy": 0.6142,
+      "seconds": 1.69
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "complement",
+        "alpha": 3.0,
+        "ngrams": 2
+      },
+      "macro_f1": 0.5432,
+      "accuracy": 0.6082,
+      "seconds": 1.88
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "complement",
+        "alpha": 10.0,
+        "ngrams": 1
+      },
+      "macro_f1": 0.4739,
+      "accuracy": 0.5758,
+      "seconds": 1.69
+    },
+    {
+      "model": "Naive Bayes",
+      "params": {
+        "type": "complement",
+        "alpha": 10.0,
+        "ngrams": 2
+      },
+      "macro_f1": 0.4311,
+      "accuracy": 0.548,
+      "seconds": 1.7
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.05,
+        "class_weight": null,
+        "ngrams": 1
+      },
+      "macro_f1": 0.6025,
+      "accuracy": 0.6533,
+      "seconds": 2.99
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.05,
+        "class_weight": null,
+        "ngrams": 2
+      },
+      "macro_f1": 0.5891,
+      "accuracy": 0.6454,
+      "seconds": 1.87
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.05,
+        "class_weight": "balanced",
+        "ngrams": 1
+      },
+      "macro_f1": 0.6235,
+      "accuracy": 0.6512,
+      "seconds": 3.58
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.05,
+        "class_weight": "balanced",
+        "ngrams": 2
+      },
+      "macro_f1": 0.6236,
+      "accuracy": 0.6495,
+      "seconds": 1.84
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.1,
+        "class_weight": null,
+        "ngrams": 1
+      },
+      "macro_f1": 0.6107,
+      "accuracy": 0.6589,
+      "seconds": 3.39
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.1,
+        "class_weight": null,
+        "ngrams": 2
+      },
+      "macro_f1": 0.6071,
+      "accuracy": 0.6545,
+      "seconds": 2.18
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.1,
+        "class_weight": "balanced",
+        "ngrams": 1
+      },
+      "macro_f1": 0.6275,
+      "accuracy": 0.6573,
+      "seconds": 3.34
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.1,
+        "class_weight": "balanced",
+        "ngrams": 2
+      },
+      "macro_f1": 0.628,
+      "accuracy": 0.6548,
+      "seconds": 2.28
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.3,
+        "class_weight": null,
+        "ngrams": 1
+      },
+      "macro_f1": 0.6162,
+      "accuracy": 0.6617,
+      "seconds": 3.96
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.3,
+        "class_weight": null,
+        "ngrams": 2
+      },
+      "macro_f1": 0.611,
+      "accuracy": 0.6554,
+      "seconds": 2.61
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.3,
+        "class_weight": "balanced",
+        "ngrams": 1
+      },
+      "macro_f1": 0.6207,
+      "accuracy": 0.6529,
+      "seconds": 4.16
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 0.3,
+        "class_weight": "balanced",
+        "ngrams": 2
+      },
+      "macro_f1": 0.6242,
+      "accuracy": 0.6558,
+      "seconds": 2.99
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 1.0,
+        "class_weight": null,
+        "ngrams": 1
+      },
+      "macro_f1": 0.6006,
+      "accuracy": 0.6426,
+      "seconds": 5.58
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 1.0,
+        "class_weight": null,
+        "ngrams": 2
+      },
+      "macro_f1": 0.5944,
+      "accuracy": 0.6393,
+      "seconds": 4.23
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "ngrams": 1
+      },
+      "macro_f1": 0.5993,
+      "accuracy": 0.6349,
+      "seconds": 5.03
+    },
+    {
+      "model": "Linear SVM",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "ngrams": 2
+      },
+      "macro_f1": 0.598,
+      "accuracy": 0.6366,
+      "seconds": 4.11
+    }
+  ],
+  "chosen": "Linear SVM"
+}
